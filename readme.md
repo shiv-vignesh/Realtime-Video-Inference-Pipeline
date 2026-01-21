@@ -11,6 +11,7 @@ A high-performance, multi-threaded C++17 video inference pipeline designed for r
 | Avg Time/Frame | 685 ms | 364 ms | **1.88x** |
 
 *Benchmark: MLSF-YOLOv3 with RGB + BEV LiDAR fusion on KITTI dataset (CPU inference)*
+!(MLSF Object Detection)[https://github.com/shiv-vignesh/Multi-Sensor-Fusion-ObjectDetection]
 
 ## Features
 
